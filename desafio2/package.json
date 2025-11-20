@@ -1,0 +1,9 @@
+{
+  "name": "desafio2",
+  "version": "1.0.0",
+  "description": "Persistencia com SQLite em Docker",
+  "main": "app.js",
+  "dependencies": {
+    "sqlite3": "^5.1.6"
+  }
+}
