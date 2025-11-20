@@ -2,8 +2,6 @@
 
 Este repositório contém a solução para os desafios práticos de Docker e Microsserviços. O objetivo é demonstrar conhecimentos em conteinerização, redes, persistência de dados e orquestração de serviços.
 
-**Aluno:** Vinicius Lima Pazos
-
 ## Estrutura do Projeto
 
 O projeto está dividido em 5 desafios independentes, cada um em sua respectiva pasta contendo a documentação específica (`README.md`) e os arquivos de configuração.
@@ -19,7 +17,7 @@ O projeto está dividido em 5 desafios independentes, cada um em sua respectiva 
 ## Tecnologias Utilizadas
 * **Docker:** Para criação e gestão dos containers.
 * **Docker Compose:** Para orquestração de múltiplos containers.
-* **Node.js:** Linguagem base para os serviços e scripts de automação.
+* **Node.js:** Linguagem base para os serviços.
 
 ## Como executar
 Acesse a pasta de cada desafio e siga as instruções detalhadas no `README.md` local.

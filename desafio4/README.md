@@ -1,4 +1,4 @@
-# Desafio 4: Microsserviços Independentes (API to API)
+# Desafio 4: Microsserviços Independentes
 
 Este desafio demonstra a comunicação direta entre dois microsserviços isolados via protocolo HTTP. 
 
